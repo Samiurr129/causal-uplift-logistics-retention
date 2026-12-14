@@ -1,0 +1,37 @@
+{
+  "seed": 42,
+  "n": 6000,
+  "n_train": 4200,
+  "n_test": 1800,
+  "treated_share": 0.31933333333333336,
+  "retention_treated": 0.5975991649269311,
+  "retention_control": 0.5996571988246817,
+  "true_ate_all": 178.88990833333335,
+  "true_ate_test": 182.35829444444448,
+  "estimators_test": {
+    "Naive difference": 399.4692007098488,
+    "Regression adjustment": 204.18115126844376,
+    "IPW (clipped)": 233.68609311411433,
+    "AIPW (doubly robust)": 180.6365298238637
+  },
+  "aipw_se": 46.80295042172957,
+  "aipw_ci95": [
+    88.90274699727374,
+    272.3703126504537
+  ],
+  "propensity_auc_test": 0.6743467613132209,
+  "propensity_min": 0.07725716090793597,
+  "propensity_max": 0.9427138001204562,
+  "propensity_share_outside_02_98": 0.0,
+  "outcome_r2_test": 0.4199019850936936,
+  "outcome_mae_test": 692.4541164331446,
+  "max_abs_smd_before": 0.4562072479195918,
+  "max_abs_smd_after_ipw": 0.08404310077468363,
+  "cate_correlation_test": 0.7039244586919914,
+  "cate_mae_test": 152.4726320571171,
+  "cate_pred_mean_test": 208.67159152767303,
+  "placebo_mean": -8.269155652766884,
+  "placebo_sd": 36.75635431356903,
+  "top_decile_tau_true": 553.8410555555555,
+  "bottom_decile_tau_true": -0.037166666666667285
+}
